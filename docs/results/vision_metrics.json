@@ -12,92 +12,1418 @@
     "goc": {
       "frame_raw": {
         "n": 4920,
-        "tp": 553,
-        "tn": 3653,
-        "fp": 83,
-        "fn": 631,
-        "accuracy": 0.8548780487804878,
-        "precision": 0.8694968553459119,
-        "recall": 0.4670608108108108,
-        "specificity": 0.9777837259100642,
-        "f1": 0.6076923076923078
+        "tp": 545,
+        "tn": 3652,
+        "fp": 84,
+        "fn": 639,
+        "accuracy": 0.8530487804878049,
+        "precision": 0.8664546899841018,
+        "recall": 0.46030405405405406,
+        "specificity": 0.9775160599571735,
+        "f1": 0.6012134583563155
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 522,
-        "tn": 3681,
-        "fp": 55,
-        "fn": 662,
-        "accuracy": 0.8542682926829268,
-        "precision": 0.9046793760831889,
-        "recall": 0.4408783783783784,
-        "specificity": 0.9852783725910065,
-        "f1": 0.5928449744463373
+        "tp": 552,
+        "tn": 3679,
+        "fp": 57,
+        "fn": 632,
+        "accuracy": 0.859959349593496,
+        "precision": 0.9064039408866995,
+        "recall": 0.46621621621621623,
+        "specificity": 0.9847430406852249,
+        "f1": 0.6157278304517568
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 304,
-        "tn": 3699,
-        "fp": 37,
-        "fn": 880,
-        "accuracy": 0.8136178861788618,
-        "precision": 0.8914956011730205,
-        "recall": 0.25675675675675674,
-        "specificity": 0.9900963597430407,
-        "f1": 0.39868852459016396
+        "tp": 272,
+        "tn": 3698,
+        "fp": 38,
+        "fn": 912,
+        "accuracy": 0.806910569105691,
+        "precision": 0.8774193548387097,
+        "recall": 0.22972972972972974,
+        "specificity": 0.9898286937901499,
+        "f1": 0.36412315930388217
       },
-      "person_detected_rate": 0.8040133779264214,
-      "ms_per_frame_mean": 13.581549039657187,
-      "ms_per_frame_p95": 24.85006490896922,
+      "person_detected_rate": 0.8088628762541806,
+      "ms_per_frame_mean": 10.960906901962145,
+      "ms_per_frame_p95": 19.472918735118586,
       "sequence": {
-        "fall_confirmed": 15,
+        "fall_confirmed": 17,
         "fall_total": 30,
         "adl_false": 4,
         "adl_total": 24
+      },
+      "per_sequence": {
+        "adl-01": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 4.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.0,
+              "STANDING"
+            ],
+            [
+              3.8,
+              "BENDING"
+            ],
+            [
+              4.4,
+              "SITTING"
+            ]
+          ]
+        },
+        "adl-02": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 5.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.667,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-03": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 5.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.6,
+              "STANDING"
+            ],
+            [
+              3.867,
+              "SITTING"
+            ]
+          ]
+        },
+        "adl-04": {
+          "strict_50pct": false,
+          "lying_ratio": 0.32,
+          "settled_posture": "STANDING",
+          "duration_s": 4.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.6,
+              "STANDING"
+            ],
+            [
+              3.133,
+              "LYING"
+            ],
+            [
+              4.733,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-05": {
+          "strict_50pct": false,
+          "lying_ratio": 0.2,
+          "settled_posture": "STANDING",
+          "duration_s": 5.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.6,
+              "STANDING"
+            ],
+            [
+              4.133,
+              "LYING"
+            ],
+            [
+              5.333,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-06": {
+          "strict_50pct": false,
+          "lying_ratio": 0.1296,
+          "settled_posture": "STANDING",
+          "duration_s": 7.6,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.067,
+              "STANDING"
+            ],
+            [
+              6.467,
+              "LYING"
+            ],
+            [
+              7.4,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-07": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 5.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.6,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-08": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 5.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.067,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-09": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 4.933,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              3.867,
+              "BENDING"
+            ],
+            [
+              4.6,
+              "SITTING"
+            ]
+          ]
+        },
+        "adl-10": {
+          "strict_50pct": true,
+          "lying_ratio": 0.6,
+          "settled_posture": "LYING",
+          "duration_s": 9.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.6,
+              "STANDING"
+            ],
+            [
+              5.2,
+              "SITTING"
+            ],
+            [
+              8.0,
+              "LYING"
+            ]
+          ]
+        },
+        "adl-11": {
+          "strict_50pct": true,
+          "lying_ratio": 0.52,
+          "settled_posture": "LYING",
+          "duration_s": 9.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              0.8,
+              "STANDING"
+            ],
+            [
+              4.733,
+              "BENDING"
+            ],
+            [
+              5.733,
+              "SITTING"
+            ],
+            [
+              7.467,
+              "BENDING"
+            ],
+            [
+              8.267,
+              "LYING"
+            ]
+          ]
+        },
+        "adl-12": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 8.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.2,
+              "STANDING"
+            ],
+            [
+              6.467,
+              "BENDING"
+            ],
+            [
+              7.533,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-13": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 8.8,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.333,
+              "STANDING"
+            ],
+            [
+              6.4,
+              "BENDING"
+            ],
+            [
+              8.267,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-14": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 7.8,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.133,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-15": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 9.133,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.467,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-16": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 7.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.6,
+              "STANDING"
+            ],
+            [
+              7.133,
+              "BENDING"
+            ],
+            [
+              7.667,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-17": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0111,
+          "settled_posture": "STANDING",
+          "duration_s": 7.6,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.333,
+              "STANDING"
+            ],
+            [
+              6.067,
+              "LYING"
+            ],
+            [
+              6.933,
+              "BENDING"
+            ],
+            [
+              7.467,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-18": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 8.8,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              3.067,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-19": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 8.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.667,
+              "STANDING"
+            ],
+            [
+              7.867,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-20": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 8.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.733,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-21": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 9.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              2.533,
+              "STANDING"
+            ],
+            [
+              6.2,
+              "BENDING"
+            ],
+            [
+              7.333,
+              "SITTING"
+            ]
+          ]
+        },
+        "adl-22": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 7.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.933,
+              "STANDING"
+            ],
+            [
+              7.133,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-23": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 7.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.2,
+              "STANDING"
+            ],
+            [
+              6.067,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-24": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 2.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-25": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.6,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-26": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-27": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-28": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 2.8,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-29": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 4.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-30": {
+          "strict_50pct": true,
+          "lying_ratio": 0.6444,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 13.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.867,
+              "STANDING"
+            ],
+            [
+              6.2,
+              "LYING"
+            ],
+            [
+              7.6,
+              "BENDING"
+            ],
+            [
+              8.6,
+              "LYING"
+            ],
+            [
+              12.2,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-31": {
+          "strict_50pct": false,
+          "lying_ratio": 0.2105,
+          "settled_posture": "STANDING",
+          "duration_s": 8.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              3.933,
+              "LYING"
+            ],
+            [
+              5.333,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-32": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8718,
+          "settled_posture": "LYING",
+          "duration_s": 6.6,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              4.133,
+              "LYING"
+            ]
+          ]
+        },
+        "adl-33": {
+          "strict_50pct": false,
+          "lying_ratio": 0.3438,
+          "settled_posture": "SITTING",
+          "duration_s": 6.6,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              4.133,
+              "LYING"
+            ],
+            [
+              4.867,
+              "STANDING"
+            ],
+            [
+              6.333,
+              "SITTING"
+            ]
+          ]
+        },
+        "adl-34": {
+          "strict_50pct": true,
+          "lying_ratio": 0.9714,
+          "settled_posture": "LYING",
+          "duration_s": 6.333,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              1.067,
+              "BENDING"
+            ],
+            [
+              2.867,
+              "LYING"
+            ],
+            [
+              4.6,
+              "STANDING"
+            ],
+            [
+              4.667,
+              "LYING"
+            ]
+          ]
+        },
+        "adl-35": {
+          "strict_50pct": false,
+          "lying_ratio": 0.4815,
+          "settled_posture": "STANDING",
+          "duration_s": 9.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              1.4,
+              "BENDING"
+            ],
+            [
+              2.4,
+              "STANDING"
+            ],
+            [
+              3.0,
+              "LYING"
+            ],
+            [
+              3.6,
+              "BENDING"
+            ],
+            [
+              5.133,
+              "LYING"
+            ],
+            [
+              8.333,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-36": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 11.267,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.933,
+              "STANDING"
+            ],
+            [
+              7.067,
+              "SITTING"
+            ],
+            [
+              8.4,
+              "STANDING"
+            ],
+            [
+              10.867,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-37": {
+          "strict_50pct": false,
+          "lying_ratio": 0.3,
+          "settled_posture": "LYING",
+          "duration_s": 11.6,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.667,
+              "STANDING"
+            ],
+            [
+              7.533,
+              "SITTING"
+            ],
+            [
+              9.533,
+              "BENDING"
+            ],
+            [
+              10.867,
+              "LYING"
+            ]
+          ]
+        },
+        "adl-38": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 11.467,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.867,
+              "STANDING"
+            ],
+            [
+              9.133,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "adl-39": {
+          "strict_50pct": false,
+          "lying_ratio": 0.4474,
+          "settled_posture": "STANDING",
+          "duration_s": 8.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              1.467,
+              "STANDING"
+            ],
+            [
+              6.8,
+              "LYING"
+            ],
+            [
+              7.933,
+              "STANDING"
+            ]
+          ]
+        },
+        "adl-40": {
+          "strict_50pct": false,
+          "lying_ratio": 0.3429,
+          "settled_posture": "STANDING",
+          "duration_s": 10.933,
+          "timeline": [
+            [
+              0.0,
+              "NO_PERSON"
+            ],
+            [
+              3.867,
+              "STANDING"
+            ],
+            [
+              7.267,
+              "LYING"
+            ],
+            [
+              7.8,
+              "BENDING"
+            ],
+            [
+              7.867,
+              "LYING"
+            ],
+            [
+              9.467,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-01": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "NO_PERSON",
+          "duration_s": 5.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              5.2,
+              "NO_PERSON"
+            ]
+          ]
+        },
+        "fall-02": {
+          "strict_50pct": true,
+          "lying_ratio": 0.95,
+          "settled_posture": "LYING",
+          "duration_s": 3.6,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              2.4,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-03": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 7.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              6.533,
+              "SITTING"
+            ]
+          ]
+        },
+        "fall-04": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 3.133,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.467,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-05": {
+          "strict_50pct": true,
+          "lying_ratio": 0.7273,
+          "settled_posture": "LYING",
+          "duration_s": 5.0,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              4.0,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-06": {
+          "strict_50pct": true,
+          "lying_ratio": 0.7667,
+          "settled_posture": "LYING",
+          "duration_s": 3.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              1.8,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-07": {
+          "strict_50pct": true,
+          "lying_ratio": 0.7619,
+          "settled_posture": "LYING",
+          "duration_s": 5.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              4.133,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-08": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 3.0,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.733,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-09": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8333,
+          "settled_posture": "LYING",
+          "duration_s": 6.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              5.2,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-10": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 4.267,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              2.133,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-11": {
+          "strict_50pct": true,
+          "lying_ratio": 0.9231,
+          "settled_posture": "LYING",
+          "duration_s": 4.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              2.733,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-12": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 3.6,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.8,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-13": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 2.8,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-14": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 2.0,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              0.667,
+              "BENDING"
+            ],
+            [
+              1.467,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-15": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8571,
+          "settled_posture": "LYING",
+          "duration_s": 2.333,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              2.0,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-16": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 1.8,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              0.8,
+              "BENDING"
+            ],
+            [
+              1.533,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-17": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.133,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-18": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 2.133,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ]
+          ]
+        },
+        "fall-19": {
+          "strict_50pct": false,
+          "lying_ratio": 0.4783,
+          "settled_posture": "LYING",
+          "duration_s": 3.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              2.6,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-20": {
+          "strict_50pct": false,
+          "lying_ratio": 0.3548,
+          "settled_posture": "BENDING",
+          "duration_s": 3.6,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.2,
+              "STANDING"
+            ],
+            [
+              2.267,
+              "LYING"
+            ],
+            [
+              3.0,
+              "BENDING"
+            ]
+          ]
+        },
+        "fall-21": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 1.8,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-22": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8182,
+          "settled_posture": "LYING",
+          "duration_s": 1.8,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.267,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-23": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "SITTING",
+          "duration_s": 2.467,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ],
+            [
+              2.333,
+              "SITTING"
+            ]
+          ]
+        },
+        "fall-24": {
+          "strict_50pct": true,
+          "lying_ratio": 1.0,
+          "settled_posture": "LYING",
+          "duration_s": 1.933,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.4,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-25": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 2.8,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-26": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8,
+          "settled_posture": "LYING",
+          "duration_s": 2.0,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              0.667,
+              "BENDING"
+            ],
+            [
+              1.533,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-27": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.0,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-28": {
+          "strict_50pct": true,
+          "lying_ratio": 0.8,
+          "settled_posture": "LYING",
+          "duration_s": 2.133,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.2,
+              "BENDING"
+            ],
+            [
+              1.933,
+              "LYING"
+            ]
+          ]
+        },
+        "fall-29": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "STANDING",
+          "duration_s": 3.267,
+          "timeline": [
+            [
+              0.0,
+              "STANDING"
+            ]
+          ]
+        },
+        "fall-30": {
+          "strict_50pct": false,
+          "lying_ratio": 0.0,
+          "settled_posture": "BENDING",
+          "duration_s": 2.267,
+          "timeline": [
+            [
+              0.0,
+              "SITTING"
+            ],
+            [
+              1.067,
+              "BENDING"
+            ]
+          ]
+        }
       }
     },
     "thieu_sang": {
       "frame_raw": {
         "n": 4920,
-        "tp": 248,
-        "tn": 3679,
-        "fp": 57,
-        "fn": 936,
-        "accuracy": 0.7981707317073171,
-        "precision": 0.8131147540983606,
-        "recall": 0.20945945945945946,
-        "specificity": 0.9847430406852249,
-        "f1": 0.3331094694425789
+        "tp": 268,
+        "tn": 3682,
+        "fp": 54,
+        "fn": 916,
+        "accuracy": 0.8028455284552846,
+        "precision": 0.8322981366459627,
+        "recall": 0.22635135135135134,
+        "specificity": 0.9855460385438972,
+        "f1": 0.3559096945551129
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 305,
+        "tp": 311,
         "tn": 3683,
         "fp": 53,
-        "fn": 879,
-        "accuracy": 0.8105691056910569,
-        "precision": 0.8519553072625698,
-        "recall": 0.25760135135135137,
+        "fn": 873,
+        "accuracy": 0.8117886178861788,
+        "precision": 0.8543956043956044,
+        "recall": 0.2626689189189189,
         "specificity": 0.985813704496788,
-        "f1": 0.39559014267185477
+        "f1": 0.4018087855297157
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 108,
-        "tn": 3699,
-        "fp": 37,
-        "fn": 1076,
-        "accuracy": 0.7737804878048781,
-        "precision": 0.7448275862068966,
-        "recall": 0.09121621621621621,
-        "specificity": 0.9900963597430407,
-        "f1": 0.16252821670428894
+        "tp": 105,
+        "tn": 3698,
+        "fp": 38,
+        "fn": 1079,
+        "accuracy": 0.7729674796747967,
+        "precision": 0.7342657342657343,
+        "recall": 0.08868243243243243,
+        "specificity": 0.9898286937901499,
+        "f1": 0.1582516955538809
       },
-      "person_detected_rate": 0.5127090301003344,
-      "ms_per_frame_mean": 13.458226336702396,
-      "ms_per_frame_p95": 24.300634799874388,
+      "person_detected_rate": 0.5188963210702341,
+      "ms_per_frame_mean": 10.786879940575961,
+      "ms_per_frame_p95": 18.458752380684018,
       "sequence": {
-        "fall_confirmed": 11,
+        "fall_confirmed": 12,
         "fall_total": 30,
         "adl_false": 3,
         "adl_total": 24
@@ -106,139 +1432,139 @@
     "nhieu": {
       "frame_raw": {
         "n": 4920,
-        "tp": 231,
+        "tp": 236,
         "tn": 3684,
         "fp": 52,
-        "fn": 953,
-        "accuracy": 0.7957317073170732,
-        "precision": 0.8162544169611308,
-        "recall": 0.19510135135135134,
+        "fn": 948,
+        "accuracy": 0.7967479674796748,
+        "precision": 0.8194444444444444,
+        "recall": 0.19932432432432431,
         "specificity": 0.9860813704496788,
-        "f1": 0.3149284253578732
+        "f1": 0.32065217391304346
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 274,
-        "tn": 3695,
-        "fp": 41,
-        "fn": 910,
-        "accuracy": 0.8067073170731708,
-        "precision": 0.8698412698412699,
-        "recall": 0.23141891891891891,
-        "specificity": 0.9890256959314775,
-        "f1": 0.3655770513675784
+        "tp": 287,
+        "tn": 3685,
+        "fp": 51,
+        "fn": 897,
+        "accuracy": 0.8073170731707318,
+        "precision": 0.849112426035503,
+        "recall": 0.24239864864864866,
+        "specificity": 0.9863490364025695,
+        "f1": 0.3771353482260184
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 118,
+        "tp": 128,
         "tn": 3699,
         "fp": 37,
-        "fn": 1066,
-        "accuracy": 0.7758130081300812,
-        "precision": 0.7612903225806451,
-        "recall": 0.09966216216216216,
+        "fn": 1056,
+        "accuracy": 0.7778455284552845,
+        "precision": 0.7757575757575758,
+        "recall": 0.10810810810810811,
         "specificity": 0.9900963597430407,
-        "f1": 0.17625093353248694
+        "f1": 0.18977020014825796
       },
-      "person_detected_rate": 0.5543478260869565,
-      "ms_per_frame_mean": 13.59487731965768,
-      "ms_per_frame_p95": 24.91151280992199,
+      "person_detected_rate": 0.5558528428093645,
+      "ms_per_frame_mean": 10.788689425758657,
+      "ms_per_frame_p95": 18.62755623878911,
       "sequence": {
         "fall_confirmed": 11,
         "fall_total": 30,
-        "adl_false": 2,
+        "adl_false": 3,
         "adl_total": 24
       }
     },
     "mo": {
       "frame_raw": {
         "n": 4920,
-        "tp": 305,
-        "tn": 3637,
-        "fp": 99,
-        "fn": 879,
-        "accuracy": 0.801219512195122,
-        "precision": 0.754950495049505,
-        "recall": 0.25760135135135137,
-        "specificity": 0.9735010706638115,
-        "f1": 0.3841309823677582
+        "tp": 297,
+        "tn": 3617,
+        "fp": 119,
+        "fn": 887,
+        "accuracy": 0.7955284552845528,
+        "precision": 0.7139423076923077,
+        "recall": 0.25084459459459457,
+        "specificity": 0.9681477516059958,
+        "f1": 0.37125
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 426,
-        "tn": 3627,
-        "fp": 109,
-        "fn": 758,
-        "accuracy": 0.823780487804878,
-        "precision": 0.7962616822429907,
-        "recall": 0.3597972972972973,
-        "specificity": 0.9708244111349036,
-        "f1": 0.49563699825479923
+        "tp": 381,
+        "tn": 3584,
+        "fp": 152,
+        "fn": 803,
+        "accuracy": 0.8058943089430894,
+        "precision": 0.7148217636022514,
+        "recall": 0.3217905405405405,
+        "specificity": 0.9593147751605996,
+        "f1": 0.4437973209085614
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 157,
-        "tn": 3681,
-        "fp": 55,
-        "fn": 1027,
-        "accuracy": 0.7800813008130081,
-        "precision": 0.7405660377358491,
-        "recall": 0.13260135135135134,
-        "specificity": 0.9852783725910065,
-        "f1": 0.22492836676217765
+        "tp": 181,
+        "tn": 3676,
+        "fp": 60,
+        "fn": 1003,
+        "accuracy": 0.7839430894308943,
+        "precision": 0.7510373443983402,
+        "recall": 0.15287162162162163,
+        "specificity": 0.9839400428265525,
+        "f1": 0.2540350877192983
       },
-      "person_detected_rate": 0.3963210702341137,
-      "ms_per_frame_mean": 12.852591383093765,
-      "ms_per_frame_p95": 23.903387819882482,
+      "person_detected_rate": 0.3939799331103679,
+      "ms_per_frame_mean": 10.969212117825283,
+      "ms_per_frame_p95": 18.879754538647834,
       "sequence": {
-        "fall_confirmed": 18,
+        "fall_confirmed": 16,
         "fall_total": 30,
-        "adl_false": 3,
+        "adl_false": 5,
         "adl_total": 24
       }
     },
     "xa": {
       "frame_raw": {
         "n": 4920,
-        "tp": 479,
-        "tn": 3536,
-        "fp": 200,
-        "fn": 705,
-        "accuracy": 0.8160569105691057,
-        "precision": 0.7054491899852725,
-        "recall": 0.4045608108108108,
-        "specificity": 0.9464668094218416,
-        "f1": 0.5142243692968331
+        "tp": 446,
+        "tn": 3475,
+        "fp": 261,
+        "fn": 738,
+        "accuracy": 0.7969512195121952,
+        "precision": 0.6308345120226309,
+        "recall": 0.3766891891891892,
+        "specificity": 0.9301391862955032,
+        "f1": 0.47170809095716554
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 434,
-        "tn": 3321,
-        "fp": 415,
-        "fn": 750,
-        "accuracy": 0.7632113821138211,
-        "precision": 0.5111896348645465,
-        "recall": 0.36655405405405406,
-        "specificity": 0.8889186295503212,
-        "f1": 0.42695523856369894
+        "tp": 428,
+        "tn": 3280,
+        "fp": 456,
+        "fn": 756,
+        "accuracy": 0.7536585365853659,
+        "precision": 0.4841628959276018,
+        "recall": 0.3614864864864865,
+        "specificity": 0.8779443254817987,
+        "f1": 0.4139264990328821
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 183,
-        "tn": 3677,
-        "fp": 59,
-        "fn": 1001,
-        "accuracy": 0.7845528455284553,
-        "precision": 0.756198347107438,
-        "recall": 0.1545608108108108,
-        "specificity": 0.9842077087794433,
-        "f1": 0.25666199158485276
+        "tp": 165,
+        "tn": 3559,
+        "fp": 177,
+        "fn": 1019,
+        "accuracy": 0.7569105691056911,
+        "precision": 0.4824561403508772,
+        "recall": 0.13935810810810811,
+        "specificity": 0.9526231263383298,
+        "f1": 0.21625163826998692
       },
-      "person_detected_rate": 0.7591973244147158,
-      "ms_per_frame_mean": 13.972851013452091,
-      "ms_per_frame_p95": 26.273237777058977,
+      "person_detected_rate": 0.7615384615384615,
+      "ms_per_frame_mean": 11.30585679229595,
+      "ms_per_frame_p95": 19.804251822642982,
       "sequence": {
-        "fall_confirmed": 16,
+        "fall_confirmed": 15,
         "fall_total": 30,
         "adl_false": 12,
         "adl_total": 24
@@ -247,47 +1573,47 @@
     "che_khuat": {
       "frame_raw": {
         "n": 4920,
-        "tp": 1,
-        "tn": 3465,
-        "fp": 271,
-        "fn": 1183,
-        "accuracy": 0.7044715447154472,
-        "precision": 0.003676470588235294,
-        "recall": 0.0008445945945945946,
-        "specificity": 0.9274625267665952,
-        "f1": 0.0013736263736263737
+        "tp": 2,
+        "tn": 3474,
+        "fp": 262,
+        "fn": 1182,
+        "accuracy": 0.7065040650406504,
+        "precision": 0.007575757575757576,
+        "recall": 0.0016891891891891893,
+        "specificity": 0.9298715203426124,
+        "f1": 0.0027624309392265192
       },
       "frame_smoothed": {
         "n": 4920,
-        "tp": 74,
-        "tn": 3453,
-        "fp": 283,
-        "fn": 1110,
-        "accuracy": 0.716869918699187,
-        "precision": 0.20728291316526612,
-        "recall": 0.0625,
-        "specificity": 0.9242505353319058,
-        "f1": 0.09604153147306943
+        "tp": 86,
+        "tn": 3467,
+        "fp": 269,
+        "fn": 1098,
+        "accuracy": 0.7221544715447155,
+        "precision": 0.24225352112676057,
+        "recall": 0.07263513513513513,
+        "specificity": 0.9279978586723768,
+        "f1": 0.11176088369070825
       },
       "frame_smoothed_legacy": {
         "n": 4920,
-        "tp": 44,
-        "tn": 3594,
-        "fp": 142,
-        "fn": 1140,
-        "accuracy": 0.739430894308943,
-        "precision": 0.23655913978494625,
-        "recall": 0.037162162162162164,
-        "specificity": 0.9619914346895075,
-        "f1": 0.06423357664233577
+        "tp": 41,
+        "tn": 3610,
+        "fp": 126,
+        "fn": 1143,
+        "accuracy": 0.7420731707317073,
+        "precision": 0.24550898203592814,
+        "recall": 0.03462837837837838,
+        "specificity": 0.9662740899357601,
+        "f1": 0.060695780903034784
       },
-      "person_detected_rate": 0.41722408026755853,
-      "ms_per_frame_mean": 14.073407996037467,
-      "ms_per_frame_p95": 25.463581248186532,
+      "person_detected_rate": 0.41204013377926424,
+      "ms_per_frame_mean": 10.891206607216327,
+      "ms_per_frame_p95": 19.038462144089863,
       "sequence": {
-        "fall_confirmed": 1,
+        "fall_confirmed": 2,
         "fall_total": 30,
-        "adl_false": 10,
+        "adl_false": 9,
         "adl_total": 24
       }
     }

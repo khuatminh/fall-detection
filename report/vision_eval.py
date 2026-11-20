@@ -180,6 +180,33 @@ def run_condition(args: tuple[str, list[str], int]) -> dict:
     return {"cond": cond, "seqs": out}
 
 
+def per_sequence(lab: dict[int, int], rows) -> dict:
+    """Kết quả 1 chuỗi cho report/fusion_eval.py (Decision Fusion).
+
+    strict_50pct   : camera báo NẰM (sau làm mượt) ở >= 50% số khung nằm thật (nhãn 1);
+                     chuỗi không có khung nằm thật -> tính trên mọi khung có nhãn -1.
+    settled_posture: tư thế làm mượt ở khung cuối chuỗi (người đã nằm yên sau ngã / xong hoạt động).
+    timeline       : [[giây, tư thế làm mượt], ...] chỉ ghi lúc đổi tư thế — để phát lại vào FusionEngine.
+    """
+    from common.protocol import LYING
+
+    target = [smooth for n, _, smooth, *_ in rows if lab.get(n, 0) == 1] or [
+        smooth for n, _, smooth, *_ in rows if lab.get(n, 0) == -1
+    ]
+    ratio = float(np.mean([p == LYING for p in target])) if target else 0.0
+    timeline = []
+    for n, _, smooth, *_ in rows:
+        if not timeline or timeline[-1][1] != smooth:
+            timeline.append([round((n - 1) / FPS, 3), smooth])
+    return {
+        "strict_50pct": ratio >= 0.5,
+        "lying_ratio": round(ratio, 4),
+        "settled_posture": rows[-1][2],
+        "duration_s": round((rows[-1][0] - 1) / FPS, 3),
+        "timeline": timeline,
+    }
+
+
 def evaluate(labels, results) -> dict:
     from common.protocol import LYING, NO_PERSON
 
@@ -221,6 +248,8 @@ def evaluate(labels, results) -> dict:
             "ms_per_frame_p95": float(np.percentile(ms, 95)),
             "sequence": seq_hits,
         }
+        if cond == "goc":  # chi tiết từng chuỗi cho report/fusion_eval.py
+            summary[cond]["per_sequence"] = {s: per_sequence(labels[s], r) for s, r in sorted(seqs.items())}
     return summary
 
 

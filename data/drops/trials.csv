@@ -1,0 +1,31 @@
+trial,timestamp,height_m,surface,belt_triggered,peak_g,pre_tilt_deg,tilt_deg,ai_score,fusion_result,note
+1,2026-11-20T01:14:48,1.0,hard_floor,yes,12.23,15,90,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=15deg, tilt=90deg); camera STANDING >=3s -> auto-dismissed"
+2,2026-11-20T01:15:02,1.2,hard_floor,yes,13.71,30,80,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=30deg, tilt=80deg); camera STANDING >=3s -> auto-dismissed"
+3,2026-11-20T01:15:22,0.8,hard_floor,yes,8.01,16,82,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=16deg, tilt=82deg); camera STANDING >=3s -> auto-dismissed"
+4,2026-11-20T01:15:41,1.0,hard_floor,yes,11.81,29,86,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=29deg, tilt=86deg); camera STANDING >=3s -> auto-dismissed"
+5,2026-11-20T01:16:01,1.2,hard_floor,yes,17.80,34,56,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=34deg, tilt=56deg); camera STANDING >=3s -> auto-dismissed"
+6,2026-11-20T01:16:45,1.2,hard_floor,no,14.45,61,17,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=17deg < 30deg)
+7,2026-11-20T01:17:54,1.0,hard_floor,yes,12.00,14,74,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=14deg, tilt=74deg); camera STANDING >=3s -> auto-dismissed"
+8,2026-11-20T01:18:14,1.0,hard_floor,yes,10.45,34,131,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=34deg, tilt=131deg); camera STANDING >=3s -> auto-dismissed"
+9,2026-11-20T01:18:27,1.2,hard_floor,yes,13.29,10,69,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=10deg, tilt=69deg); camera STANDING >=3s -> auto-dismissed"
+10,2026-11-20T01:18:37,1.0,hard_floor,yes,10.86,50,164,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=50deg, tilt=164deg); camera STANDING >=3s -> auto-dismissed"
+11,2026-11-20T01:19:40,1.0,hard_floor,no,10.52,57,15,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=15deg < 30deg)
+12,2026-11-20T01:19:54,1.0,hard_floor,no,11.01,8,16,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=16deg < 30deg)
+13,2026-11-20T01:20:08,1.2,hard_floor,no,13.99,21,13,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=13deg < 30deg)
+14,2026-11-20T01:20:50,1.2,hard_floor,no,13.76,22,55,0.430,-,"rejected on-belt by TinyML classifier (AI=0.430 < 0.50, tilt=55deg)"
+15,2026-11-20T01:21:05,1.0,hard_floor,no,12.56,30,23,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=23deg < 30deg)
+16,2026-11-20T01:21:18,0.8,hard_floor,yes,6.42,54,70,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=54deg, tilt=70deg); camera STANDING >=3s -> auto-dismissed"
+17,2026-11-20T01:22:09,0.8,hard_floor,no,8.59,24,6,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=6deg < 30deg)
+18,2026-11-20T01:22:28,0.8,hard_floor,no,7.74,25,12,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=12deg < 30deg)
+19,2026-11-20T01:22:40,1.2,hard_floor,yes,14.17,52,67,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=52deg, tilt=67deg); camera STANDING >=3s -> auto-dismissed"
+20,2026-11-20T01:22:48,1.2,hard_floor,no,13.37,56,9,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=9deg < 30deg)
+21,2026-11-20T01:23:00,1.2,hard_floor,no,16.01,52,43,0.004,-,"rejected on-belt by TinyML classifier (AI=0.004 < 0.50, tilt=43deg)"
+22,2026-11-20T01:23:17,1.2,hard_floor,no,13.63,20,12,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=12deg < 30deg)
+23,2026-11-20T01:23:22,1.2,hard_floor,yes,16.41,19,75,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=19deg, tilt=75deg); camera STANDING >=3s -> auto-dismissed"
+24,2026-11-20T01:23:42,1.0,hard_floor,yes,10.73,19,44,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=19deg, tilt=44deg); camera STANDING >=3s -> auto-dismissed"
+25,2026-11-20T01:24:32,1.0,hard_floor,no,12.84,20,8,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=8deg < 30deg)
+26,2026-11-20T01:24:55,0.8,hard_floor,yes,3.55,16,43,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=16deg, tilt=43deg); camera STANDING >=3s -> auto-dismissed"
+27,2026-11-20T01:25:19,1.2,hard_floor,yes,13.69,49,34,0.953,IGNORED,"belt triggered (AI=0.953, pre_tilt=49deg, tilt=34deg); camera STANDING >=3s -> auto-dismissed"
+28,2026-11-20T01:25:46,1.0,hard_floor,no,12.85,15,4,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=4deg < 30deg)
+29,2026-11-20T01:26:35,1.2,hard_floor,yes,15.60,8,73,0.996,IGNORED,"belt triggered (AI=0.996, pre_tilt=8deg, tilt=73deg); camera STANDING >=3s -> auto-dismissed"
+30,2026-11-20T01:26:58,0.8,hard_floor,no,2.33,52,22,0.000,-,rejected on-belt by post-drop tilt constraint (tilt=22deg < 30deg)

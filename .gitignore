@@ -6,6 +6,7 @@ logs/
 
 data/*
 !data/belt/
+!data/drops/
 build/
 models/*.pt
 models/*.task
